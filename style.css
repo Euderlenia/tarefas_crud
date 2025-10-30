@@ -1,0 +1,130 @@
+/* ======== ESTILO GERAL ======== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  margin: 40px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ======== CONTEÚDO PRINCIPAL ======== */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+
+th {
+  background-color: #162f49;
+  color: white;
+  padding: 12px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background-color: #f0f4f8;
+}
+
+/* ======== BOTÕES ======== */
+a.btn, button {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 6px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 4px;
+  transition: 0.3s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary { background: #234d79; }
+.btn-primary:hover { background: #1e4f91; }
+
+.btn-success { background: #38a169; }
+.btn-success:hover { background: #2f855a; }
+
+.btn-warning { background: #dd6b20; }
+.btn-warning:hover { background: #c05621; }
+
+.btn-danger { background: #e53e3e; }
+.btn-danger:hover { background: #c53030; }
+
+/* ======== FORMULÁRIOS ======== */
+form {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  max-width: 500px;
+  margin: 20px auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* ======== PRIORIDADES ======== */
+.baixa { color: #38a169; font-weight: bold; }
+.media { color: #dd6b20; font-weight: bold; }
+.alta { color: #e53e3e; font-weight: bold; }
+
+/* ======== DIFERENÇAS DE PÁGINAS ======== */
+body.create { background-color: #e8f0ff; }
+body.edit { background-color: #fffbea; }
+body.delete { background-color: #ffecec; text-align: center; }
+
+/* ======== VOLTAR ======== */
+.voltar {
+  display: inline-block;
+  margin: 15px;
+  font-weight: bold;
+  color: #2b6cb0;
+}
+
+/* ======== RODAPÉ ======== */
+footer {
+  margin-top: auto;
+  background-color: #000000;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+  border-top: 3px solid #000000;
+}
+
+footer p { margin: 0; }
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 600px) {
+  body { margin: 20px; }
+  table { font-size: 14px; }
+  form { width: 100%; }
+  a.btn, button { width: 100%; text-align: center; margin-bottom: 8px; }
+}
